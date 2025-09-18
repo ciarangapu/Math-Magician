@@ -1,0 +1,38 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  border-bottom: 1px solid #ccc;
+}
+
+.logo {
+  font-size: 1.8rem;
+  font-weight: bold;
+}
+
+.navbar ul {
+  display: flex;
+  gap: 15px;
+  list-style: none;
+}
+
+.navbar li {
+  position: relative;
+}
+
+.navbar li:not(:last-child)::after {
+  content: "|";
+  margin-left: 10px;
+  color: black;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: blue;
+  font-weight: bold;
+}
+
+.navbar a:hover {
+  text-decoration: underline;
+}
